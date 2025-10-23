@@ -1,0 +1,99 @@
+.trips-list {
+    background: #fff;
+}
+
+.grid-view .btn-action {
+    padding: 4px 8px;
+    line-height: 1;
+}
+
+.grid-view .table > tbody > tr > td {
+    vertical-align: middle;
+}
+
+.td-view,
+.td-action {
+    text-align: center;
+}
+
+.td-price {
+    white-space: nowrap;
+}
+
+.list-header {
+    display: table;
+    width: 100%;
+    padding: 5px;
+}
+.list-title {
+    display: table-cell;
+    width: 1%;
+    white-space: nowrap;
+    padding-right: 25px;
+}
+
+.list-toolbar {
+    display: table-cell;
+}
+
+.list-toolbar-last {
+    display: table-cell;
+    width: 1%;
+}
+
+.btn-batch {
+    padding: 4px 8px;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.goto-full {
+    margin-left: 3px;
+    padding: 3px;
+    line-height: 1;
+}
+
+#confirm_cancel .BtnConfirm .fa-spin {
+    display: none;
+}
+
+#confirm_cancel .BtnConfirm.ajaxPending .fa-spin {
+    display: inline-block;
+}
+
+.grid-view thead th a.asc:after,
+.grid-view thead th a.desc:after {
+    position: relative;
+    top: 1px;
+    display: inline-block;
+    font-family: 'Glyphicons Halflings';
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+    padding-left: 5px;
+}
+
+.grid-view thead th a.asc:after {
+    content: "\e155";
+}
+
+.grid-view thead th a.desc:after {
+    content: "\e156";
+}
+
+.td-exrs {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+#modalSelectRow .modal-header {
+    display: none;
+}
+
+#modalBulkDeleteScp .BtnConfirm .fa-spin {
+    display: none;
+}
+
+#modalBulkDeleteScp .BtnConfirm.ajaxPending .fa-spin {
+    display: inline-block;
+}

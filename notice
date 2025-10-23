@@ -1,0 +1,19 @@
+# БД
+mysqldump -u root -p spor > /opt/spor.sql
+sed -i spor.sql -e 's/utf8mb4_0900_ai_ci/utf8mb4_unicode_ci/g'
+mysql -u root -p spor < /opt/spor.sql
+
+
+redis-cli flushall
+
+
+# ТАЙМЕРЫ
+systemctl daemon-reload
+systemctl list-timers
+
+
+systemctl enable notice.timer
+systemctl disable  notice.timer
+
+systemctl start notice.timer
+systemctl stop notice.timer
