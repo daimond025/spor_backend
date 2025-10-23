@@ -72,7 +72,7 @@
 
     var name_token = 'firebaseMessagingToken';
     const firebaseConfig = {
-        apiKey: "AIzaSyCchW0dCF1b6p9LHGq0ECUfQhYj-VogR9Y",
+        apiKey: "",
         authDomain: "disdis-324711.firebaseapp.com",
         projectId: "disdis-324711",
         storageBucket: "disdis-324711.appspot.com",

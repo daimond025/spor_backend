@@ -124,8 +124,8 @@ class TestController extends \yii\web\Controller
 
 
         $url = 'https://fcm.googleapis.com/fcm/send';
-        $YOUR_API_KEY = 'AAAAPwgqlWQ:APA91bEQWTFfXJX2ewH7yvNdvktKP4yMexD_zE4r5ZnOAbBP9RK5JV5aLSsK2hfL3YaD07EeRUOiRHyBI6j6kuvUGvVvS3oNV8yjFT21gEytSjXTapFuwimEwdLN71UdL0mn5cLZkpN4';
-        $YOUR_TOKEN_ID = 'd3loDN_UQUGK-7QNUDBxix:APA91bF277AkGEwM6fQyAVGj9s6DiHmlLGTFa8WT3nJ2pBZb2WnqsrGZsXjRjNi5bKk8catwO6w11Ucq0-FR56lfgl1UR1C01di-vOCksdqfNG7YE6LTcqpPzwiW8tWwgg3p3XyFTZ4I';
+        $YOUR_API_KEY = '';
+        $YOUR_TOKEN_ID = '';
         $request_body = [
             'to' => $YOUR_TOKEN_ID,
             'notification' => [
